@@ -37,9 +37,14 @@ Don't fail miserably,
 
 Fail fashionably with Note Maker, <strong>TODAY!</strong>
 
-### Donate
+## Original Links by the Author (Unaffiliated with Zanop Technologies)
 
-Buy me a [coffee](https://ko-fi.com/coolguy158) to fuel my study sesh! 
+- [Buy Me A Coffee](https://ko-fi.com/coolguy158) to fuel my study sesh! 
+- <p><strong>Creator: </strong><a href="https://github.com/CoolGuy158-Git">CoolGuy158</a></p>
+- <p><strong>Buy me a coffee so I can study: </strong><a href="https://ko-fi.com/coolguy158">Kofi</a></p>
+- <p><strong>Share it to others: </strong><a href="https://coolguy158.itch.io/note-maker">Itch</a></p>
+- <p><strong>Themes: </strong><a href="https://github.com/a13xe/CTkThemesPack">CTkThemesPack</a></p>
+
 
 ---
 
@@ -89,15 +94,6 @@ What you can contribute:
 - [ ] Fix bugs
 - [ ] Add more themes
 
-### Credits
-
----
-
-<p><strong>Creator: </strong><a href="https://github.com/CoolGuy158-Git">CoolGuy158</a></p>
-<p><strong>Buy me a coffee so I can study: </strong><a href="https://ko-fi.com/coolguy158">Kofi</a></p>
-<p><strong>Share it to others: </strong><a href="https://coolguy158.itch.io/note-maker">Itch</a></p>
-<p><strong>Themes: </strong><a href="https://github.com/a13xe/CTkThemesPack">CTkThemesPack</a></p>
-
 ### Notes
 
 ---
@@ -105,3 +101,9 @@ What you can contribute:
 - Click enter twice to submit your pasted thing
 - The terminal may appear during run, don't be afraid of it, it's just being transparent.
 - To change appearance and other options, go to ```core/settings.nm```
+
+### Disclaimer <!-- THIS WAS ADDED BY JOHN ADMAN -->
+
+---
+
+We do not own the third-party websites and we are not liable on what those websites may contain, the author is a seperate entity and is not affiliated with Zanop Technologies, we thank him for his work.
