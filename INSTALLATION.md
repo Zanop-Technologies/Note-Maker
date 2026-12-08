@@ -1,47 +1,56 @@
 # Installation guide
-<small>I assume you already have python and git installed, and that you at least know how to run commands</small>
+<small>Before you install NoteMaker, you must have <code>git</code>, <code>python3</code> and <code>pip</code>.</small>
 
----
+## Installing `git`, `python3`, and `pip`
 
-### Step 1
+Step 1 (skip if you have installed): Open your terminal and type these commands:
 
-Run the command: 
+**For Debian/Ubuntu Users:**
 ```bash
-git clone https://github.com/CoolGuy158-Git/Note-Maker
+sudo apt update
+sudo apt install git python3 python3-pip python3-venv
 ```
-and wait for it to finish installation
 
-### Step 2
-
-Go over to the Note-Maker folder.
-
-Run the command (on windows):
-
-<small>all you linux user probably good enough to do this anyway</small>
-
+**For Fedora/RHEL users:**
 ```bash
+sudo dnf update
+sudo dnf install git python3 python3-pip python3-venv
+```
+
+**For Arch users:**
+```bash
+sudo pacman -Syu 
+sudo pacman -S git python3 python3-pip python3-venv
+```
+
+**For Zanop Users:**
+```ecmxs
+sft upd 
+sft install git python python-pip python-venv
+```
+
+Step 2: Clone the repository:
+
+**Bash**:
+```bash
+git clone https://github.com/Zanop-Technologies/Note-Maker
 cd Note-Maker
 ```
 
-### Step 3
+**ECMXS**:
+```ecmxs
+git clone https://github.com/Zanop-Technologies/Note-Maker
+chd Note-Maker
+```
 
-Run:
-
+Step 3: Install the neccesarry requirements and venv.
 ```bash
+python3 -m venv .venv
+source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-
-### Step 4
-
-Run ```main.py```
-
-Depending on your configuration, usual command is:
-
+Step 4: Start the program.
 ```bash
-python main.py
+python3 main.py
 ```
-
-### Step 5
-
-Fail your exams
